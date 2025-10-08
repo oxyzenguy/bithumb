@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="14b2cdfd-d377-4998-bbae-a553cba91810" name="Changes" comment="처음으로 깃허브에 올림">
+    <list default="true" id="14b2cdfd-d377-4998-bbae-a553cba91810" name="Changes" comment="매수시 평단가에 맞게 다시 매도 주문하도록 수정">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -113,11 +113,20 @@
       <option name="project" value="LOCAL" />
       <updated>1759829868633</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="백테스트 및 실거래 모드 시작 까지 완료">
+      <option name="closed" value="true" />
+      <created>1759831372515</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1759831372515</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="처음으로 깃허브에 올림" />
-    <option name="LAST_COMMIT_MESSAGE" value="처음으로 깃허브에 올림" />
+    <MESSAGE value="백테스트 및 실거래 모드 시작 까지 완료" />
+    <option name="LAST_COMMIT_MESSAGE" value="백테스트 및 실거래 모드 시작 까지 완료" />
   </component>
 </project>
