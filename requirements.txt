@@ -1,0 +1,7 @@
+python-dotenv>=1.0.0
+requests>=2.31.0
+PyJWT>=2.8.0
+cryptography>=41.0.0
+openpyxl
+gspread>=5.12.4
+google-auth-oauthlib>=1.2.0
